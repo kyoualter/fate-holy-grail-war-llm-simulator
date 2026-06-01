@@ -1,0 +1,5 @@
+{
+  "name": "Fate/Simulacrum: Holy Grail War Simulator",
+  "description": "A dynamic simulator for a Holy Grail War, where users create a roster of Masters and Servants and watch the narrative unfold, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
